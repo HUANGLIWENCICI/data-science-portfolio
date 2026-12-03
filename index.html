@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Liwen Huang's data science portfolio, featuring a CISC7204 team project on economic development and adult obesity.">
+<meta name="description" content="Liwen Huang’s CISC7204 data science portfolio, featuring work on education, well-being, and economic development and obesity.">
 <title>Liwen Huang | Data Science Portfolio</title>
 <style>
 :root {
@@ -38,6 +38,10 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); margin: 0 0 .85rem; }
 .grid { display: grid; gap: 1.4rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 figure { margin: 0; border: 1px solid var(--rule); border-radius: .6rem; background: var(--white); overflow: hidden; }
 figure.wide { grid-column: 1 / -1; }
+.project-card { background: var(--white); border: 1px solid var(--rule); border-radius: .6rem; padding: 1.1rem 1.25rem; }
+.project-card h3 { margin: .35rem 0; font: 700 1.38rem/1.2 Georgia, serif; }
+.project-card p:last-child { margin-bottom: 0; }
+.project-card .label { font-size: .9rem; }
 figure img { display: block; width: 100%; height: auto; }
 figcaption { padding: .8rem 1.1rem 1.15rem; }
 figcaption strong { display: block; margin-bottom: .3rem; }
@@ -51,13 +55,13 @@ footer { padding-block: 1.25rem 2rem; }
 <header id="top">
   <nav class="wrap" aria-label="Portfolio navigation">
     <a href="#top">Liwen Huang</a>
-    <ul><li><a href="#findings">Findings</a></li><li><a href="#about">About me</a></li></ul>
+    <ul><li><a href="#findings">Main project</a></li><li><a href="#coursework">Other projects</a></li><li><a href="#about">About me</a></li></ul>
   </nav>
 </header>
 <main>
   <section class="hero" aria-labelledby="title">
     <div class="wrap">
-      <p class="label">Data science portfolio · CISC7204 team project</p>
+      <p class="label">Data science portfolio · Featured project · Assignment 03</p>
       <h1 id="title">Economic Development and Obesity</h1>
       <p>How did the association between GDP per capita and adult obesity prevalence change across countries from 1990 to 2024, and how did obesity trends differ by region?</p>
       <p><a class="action" href="https://github.com/WONGMEIKEIMiki/CISC7204-Class-B-Team-04-Final-Project">View Team 04’s project repository</a></p>
@@ -86,6 +90,25 @@ footer { padding-block: 1.25rem 2rem; }
       <p>Team 04 used country-year data from <a href="https://ourworldindata.org/grapher/obesity-vs-gdp">Our World in Data</a>. The team filtered the study period and world regions, checked duplicate records and missing values, and calculated annual Pearson and Spearman correlations. The regional trend analysis uses annual medians.</p>
       <p>Country coverage varies by year. These observational results describe associations between country-level indicators. The analysis cannot establish causation or predict an individual’s health outcomes.</p>
       <p><strong>Project status</strong> · Final analysis completed. The team repository documents the Notebook, reproducibility steps, and outputs.</p>
+    </section>
+    <section class="section" id="coursework" aria-labelledby="coursework-heading">
+      <h2 id="coursework-heading">Other CISC7204 projects</h2>
+      <div class="grid">
+        <article class="project-card" id="assignment-01">
+          <p class="label">Assignment 01 · Paired project</p>
+          <h3>Does Education Pay Off?</h3>
+          <p>We used the 2022 General Social Survey to examine how years of education relate to personal income in the United States. Our proposal combined exploratory plots with a regression that accounted for age, gender, and race.</p>
+          <p>I helped choose the topic and wrote the project purpose and success criteria.</p>
+          <!-- Add the public Assignment 01 repository link here when available. -->
+        </article>
+        <article class="project-card" id="assignment-02">
+          <p class="label">Assignment 02 · Paired project</p>
+          <h3>Does Money Buy Happiness?</h3>
+          <p>We studied whether higher personal income was associated with greater self-reported happiness in the 2022 General Social Survey. The analysis compared happiness across income quartiles and found a modest overall association.</p>
+          <p>I wrote the project purpose and success criteria, and assembled the revised proposal.</p>
+          <!-- Add the public Assignment 02 repository link here when available. -->
+        </article>
+      </div>
     </section>
     <section class="section" id="about">
       <h2>About me</h2>
