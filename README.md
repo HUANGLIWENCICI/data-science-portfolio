@@ -14,7 +14,5 @@ Team 04 examined how the association between GDP per capita and adult obesity pr
 
 ## Other coursework
 
-- **Assignment 01 · Does Education Pay Off?** — A paired project on education and personal income in the United States.
-(https://github.com/HUANGLIWENCICI/CISC7204-Assignment01-Education-Income)
-- **Assignment 02 · Does Money Buy Happiness?** — A paired project on income and self-reported happiness.
-(https://github.com/HUANGLIWENCICI/CISC7204-Assignment02-Income-Happiness)
+- **Assignment 01 · Does Education Pay Off?** — A paired project on education and personal income in the United States. [View on GitHub](https://github.com/HUANGLIWENCICI/CISC7204-Assignment01-Education-Income)
+- **Assignment 02 · Does Money Buy Happiness?** — A paired project on income and self-reported happiness. [View on GitHub](https://github.com/HUANGLIWENCICI/CISC7204-Assignment02-Income-Happiness)
